@@ -1,0 +1,61 @@
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.AssemblyInfoInputs.cache
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.AssemblyInfo.cs
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.csproj.CoreCompileInputs.cache
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.RazorAssemblyInfo.cache
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.RazorAssemblyInfo.cs
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\appsettings.json
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.staticwebassets.runtime.json
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.exe
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.deps.json
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.runtimeconfig.json
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.dll
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.pdb
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets\msbuild.ProjetoFinalFront.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets\msbuild.build.ProjetoFinalFront.props
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ProjetoFinalFront.props
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ProjetoFinalFront.props
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\scopedcss\bundle\ProjetoFinalFront.styles.css
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\scopedcss\projectbundle\ProjetoFinalFront.bundle.scp.css
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.dll
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\refint\ProjetoFinalFront.dll
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.pdb
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.genruntimeconfig.cache
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ref\ProjetoFinalFront.dll
+C:\Users\SENAI3EM\Desktop\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.sourcelink.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\appsettings.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.staticwebassets.runtime.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.staticwebassets.endpoints.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.exe
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.deps.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.runtimeconfig.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.dll
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\bin\Debug\net8.0\ProjetoFinalFront.pdb
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.AssemblyInfoInputs.cache
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.AssemblyInfo.cs
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.csproj.CoreCompileInputs.cache
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.RazorAssemblyInfo.cache
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.RazorAssemblyInfo.cs
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.sourcelink.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\scopedcss\bundle\ProjetoFinalFront.styles.css
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\scopedcss\projectbundle\ProjetoFinalFront.bundle.scp.css
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.dll
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\refint\ProjetoFinalFront.dll
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.pdb
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ProjetoFinalFront.genruntimeconfig.cache
+C:\Users\eduar\Downloads\JHAR-Style-main (02)\JHAR-Style-main\ProjetoFinal_API\ProjetoFinalFront\ProjetoFinalFront\obj\Debug\net8.0\ref\ProjetoFinalFront.dll

@@ -1,0 +1,441 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\inputmodels\\itemcarrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\inputmodels\\itemcarrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\viewmodels\\itemcarrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\viewmodels\\itemcarrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\controllers\\carrinhoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\controllers\\carrinhoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\viewmodels\\produtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\viewmodels\\produtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\viewmodels\\carrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\viewmodels\\carrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\carrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\carrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127012211_AddTamanho03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProjetoFinal_API\\Migrations\\20251127012211_AddTamanho03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127011056_AddTamanho02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProjetoFinal_API\\Migrations\\20251127011056_AddTamanho02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127003902_AddTamanho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProjetoFinal_API\\Migrations\\20251127003902_AddTamanho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\inputmodels\\produtoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\inputmodels\\produtoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251120174904_addimagempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251120174904_addimagempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\inputmodels\\carrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\inputmodels\\carrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251022204412_addbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251022204412_addbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251023222640_addim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251023222640_addim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251119215743_arumando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251119215743_arumando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251120012830_mudandocarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251120012830_mudandocarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\eduar\\downloads\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251120173538_addpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251120173538_addpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251120174904_addImagemPedido.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251120174904_addImagemPedido.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251120174904_addImagemPedido.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251120174904_addImagemPedido.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251120174904_addImagemPedido.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:49:05.346Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemCarrinhoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:38:39.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarrinhosController.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAYwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:05:32.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwCgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T01:12:27.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemCarrinhoInputModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:10:23.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdutoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T01:17:54.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ItemCarrinho.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemCarrinho.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ItemCarrinho.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemCarrinho.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\ItemCarrinho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:09:33.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarrinhoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T01:14:07.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Carrinho.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Carrinho.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\Carrinho.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Carrinho.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\Carrinho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T22:22:11.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251127012211_AddTamanho03.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127012211_AddTamanho03.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251127012211_AddTamanho03.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127012211_AddTamanho03.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251127012211_AddTamanho03.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T01:22:12.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Produto.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\Produto.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Produto.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T22:23:49.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251127011056_AddTamanho02.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127011056_AddTamanho02.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251127011056_AddTamanho02.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127011056_AddTamanho02.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251127011056_AddTamanho02.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T01:10:57.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251127003902_AddTamanho.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127003902_AddTamanho.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251127003902_AddTamanho.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127003902_AddTamanho.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251127003902_AddTamanho.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwDAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T00:39:02.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Controllers\\PedidoController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAowG8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:30:28.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Pedido.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\Pedido.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Pedido.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:26:07.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProdutoInputModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T22:24:33.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ItemPedido.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemPedido.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ItemPedido.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemPedido.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\ItemPedido.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:28:57.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251120012830_mudandoCarrinho.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251120012830_mudandoCarrinho.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251120012830_mudandoCarrinho.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251120012830_mudandoCarrinho.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251120012830_mudandoCarrinho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T01:28:30.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251120173538_addPedido.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251120173538_addPedido.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251120173538_addPedido.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251120173538_addPedido.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251120173538_addPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:35:38.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CarrinhoInputModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T01:17:21.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251119215743_Arumando.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251119215743_Arumando.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251119215743_Arumando.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251119215743_Arumando.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251119215743_Arumando.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:57:44.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Data\\Context.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Data\\Context.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Data\\Context.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Data\\Context.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAywCcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:16:06.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251023222640_AddIm.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251023222640_AddIm.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251023222640_AddIm.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251023222640_AddIm.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251023222640_AddIm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T22:26:42.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251022204412_AddBanco.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251022204412_AddBanco.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251022204412_AddBanco.cs",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251022204412_AddBanco.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251022204412_AddBanco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:44:12.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\appsettings.json",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\appsettings.json",
+              "ToolTip": "C:\\Users\\eduar\\Downloads\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\appsettings.json",
+              "RelativeToolTip": "ProjetoFinal_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T20:41:40.699Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

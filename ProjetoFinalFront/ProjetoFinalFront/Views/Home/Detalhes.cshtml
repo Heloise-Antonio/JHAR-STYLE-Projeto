@@ -1,0 +1,194 @@
+﻿@model ProjetoFinalFront.Model.ViewModels.ProdutoViewModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@Model.nome</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+
+    <style>
+        body {
+            background-color: #fff;
+        }
+
+        .top-bar {
+            background-color: #fff;
+            border-bottom: 2px solid #900;
+        }
+
+            .top-bar .nav-link {
+                color: #900 !important;
+                font-weight: 700;
+            }
+
+        .info-bar {
+            background-color: #900;
+            color: #fff;
+            font-weight: 500;
+            font-size: 0.9rem;
+            padding: 5px 15px;
+        }
+
+        .product-container {
+            max-width: 900px;
+            margin: 40px auto;
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .product-image img {
+            width: 320px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            transition: transform 0.4s ease;
+        }
+
+            .product-image img:hover {
+                transform: scale(1.05);
+            }
+
+        .product-details h3 {
+            font-weight: 600;
+        }
+
+        .product-details p.price {
+            font-weight: 700;
+            font-size: 1.5rem;
+            margin: 10px 0;
+        }
+
+        .sizes button {
+            border: 1px solid #000;
+            background: none;
+            margin-right: 5px;
+            padding: 5px 10px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+            .sizes button:hover {
+                background-color: #900;
+                color: #fff;
+                border-color: #900;
+            }
+
+        .btn-buy {
+            background-color: #900;
+            color: #fff;
+            border: none;
+            padding: 10px 25px;
+            margin-right: 10px;
+            transition: 0.3s;
+        }
+
+            .btn-buy:hover {
+                background-color: #700;
+            }
+
+        .btn-cart {
+            border: 1px solid #900;
+            color: #900;
+            background: none;
+            padding: 10px 25px;
+            transition: 0.3s;
+        }
+
+            .btn-cart:hover {
+                background-color: #900;
+                color: #fff;
+            }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="container-fluid py-2 top-bar">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="d-flex align-items-center">
+                <img src="~/img/logo.png" alt="Jhar Style" style="height:40px;" class="me-2">
+                <div class="fw-bold text-uppercase">
+                    JHAR <span class="text-danger">STYLE</span><br />
+                    <small class="text-muted">Estilo que acompanha seu ritmo</small>
+                </div>
+            </div>
+
+            <div class="flex-grow-1 mx-4">
+                <form class="d-flex">
+                    <div class="input-group">
+                        <input class="form-control border-danger" type="search" placeholder="Buscar..." aria-label="Search">
+                        <button class="btn btn-danger" type="submit"><i class="bi bi-search text-white"></i></button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="d-flex align-items-center">
+                <a asp-controller="Home" asp-action="Register" class="btn btn-danger px-4 me-2">Registrar</a>
+                <a asp-controller="Home" asp-action="Login" class="btn btn-danger px-4 me-3">Entrar</a>
+                <a href="#" class="text-dark me-3"><i class="bi bi-person fs-4"></i></a>
+                <a asp-controller="Home" asp-action="Carrinho" class="text-dark me-3"><i class="bi bi-cart fs-4"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-arrow-clockwise fs-4"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Info bar -->
+    <div class="info-bar d-flex justify-content-center gap-5">
+        <div><i class="bi bi-credit-card"></i> Parcelamento até 3x sem juros</div>
+        <div><i class="bi bi-truck"></i> Frete grátis a partir de R$ 299</div>
+    </div>
+
+    <!-- Produto -->
+    <div class="product-container">
+        <div class="product-image">
+            <img src="@(string.IsNullOrEmpty(Model.Imagem)
+                                                  ? Url.Content("~/images/sem-imagem.jpg")
+                                                  : Url.Content(Model.Imagem))" alt="@Model.nome">
+        </div>
+
+        <div class="product-details">
+            <h3>@Model.nome</h3>
+
+            <p class="price">R$ @Model.preco.ToString("F2")</p>
+
+            <p>@Model.descricao</p>
+
+            <div class="sizes mb-3">
+
+                @if (!string.IsNullOrEmpty(Model.tamanho))
+                {
+                    var tamanhos = Model.tamanho.Split(',').ToList();
+
+                    foreach (var t in tamanhos)
+                    {
+                        <button class="size-btn">@t.Trim()</button>
+                    }
+                }
+
+            </div>
+
+            <div class="buttons">
+                <form asp-controller="Home" asp-action="AdicionarCarrinho" method="post" class="d-flex align-items-center gap-2">
+                    <input type="hidden" name="produtoId" value="@Model.ProdutoId" />
+
+                    <!-- Campo de quantidade -->
+                    <input type="number" name="quantidade" value="1" min="1" class="form-control" style="width: 80px;">
+
+                    <!-- Botão para adicionar com estilo personalizado -->
+                    <button type="submit" class="btn-cart">
+                        <i class="bi bi-cart-plus"></i> Adicionar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,514 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\home\\produtosfutebol.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\home\\produtosfutebol.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\home\\detalhes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\home\\detalhes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\models\\produtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\models\\produtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\models\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\models\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\controllers\\admistracaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\controllers\\admistracaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\home\\carrinho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\home\\carrinho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\home\\finalizarcompra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\home\\finalizarcompra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\models\\carrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\models\\carrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\models\\carrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\models\\carrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\models\\itemcarrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\models\\itemcarrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\models\\itemcarrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\models\\itemcarrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\admistracao\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\admistracao\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\admistracao\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\admistracao\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\admistracao\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\admistracao\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\admistracao\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\admistracao\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\shared\\_layout_cadastro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\shared\\_layout_cadastro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\data\\migrations\\20251022204635_addbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\data\\migrations\\20251022204635_addbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|c:\\users\\eduar\\onedrive\\documentos\\jhar_front\\projetofinalfront\\projetofinalfront\\projetofinalfront.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4C50BD7A-7720-4886-B578-E9B6F3F8466D}|ProjetoFinalFront\\ProjetoFinalFront.csproj|solutionrelative:projetofinalfront\\projetofinalfront.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAwwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T23:17:52.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T21:19:53.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\Pedido.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:38:26.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProdutoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\ProdutoViewModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Models\\ProdutoViewModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\ProdutoViewModel.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Models\\ProdutoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T01:36:01.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ItemPedido.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\ItemPedido.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Models\\ItemPedido.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\ItemPedido.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Models\\ItemPedido.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:39:44.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Detalhes.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\Detalhes.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Home\\Detalhes.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\Detalhes.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Home\\Detalhes.cshtml",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAgwK4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T22:38:49.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAwwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T20:19:40.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutosFutebol.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\ProdutosFutebol.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Home\\ProdutosFutebol.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\ProdutosFutebol.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Home\\ProdutosFutebol.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T01:34:55.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\Produto.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Models\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T21:35:09.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdmistracaoController.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Controllers\\AdmistracaoController.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Controllers\\AdmistracaoController.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Controllers\\AdmistracaoController.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Controllers\\AdmistracaoController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T21:22:59.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ProjetoFinalFront\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-22T20:17:17.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CarrinhoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\CarrinhoViewModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Models\\CarrinhoViewModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\CarrinhoViewModel.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Models\\CarrinhoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T01:35:12.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CarrinhoInputModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\CarrinhoInputModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Models\\CarrinhoInputModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\CarrinhoInputModel.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Models\\CarrinhoInputModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T01:37:50.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ItemCarrinhoInputModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\ItemCarrinhoInputModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Models\\ItemCarrinhoInputModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\ItemCarrinhoInputModel.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Models\\ItemCarrinhoInputModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T01:38:27.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FinalizarCompra.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\FinalizarCompra.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Home\\FinalizarCompra.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\FinalizarCompra.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Home\\FinalizarCompra.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAYwEYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T17:40:11.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ItemCarrinhoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\ItemCarrinhoViewModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Models\\ItemCarrinhoViewModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Models\\ItemCarrinhoViewModel.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Models\\ItemCarrinhoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:48:55.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Carrinho.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\Carrinho.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Home\\Carrinho.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Home\\Carrinho.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Home\\Carrinho.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T21:00:18.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Admistracao\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Admistracao\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Admistracao\\Edit.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Admistracao\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T21:38:37.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Admistracao\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Admistracao\\Index.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Admistracao\\Index.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Admistracao\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAC0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T21:36:18.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Admistracao\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Admistracao\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Admistracao\\Delete.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Admistracao\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T21:39:43.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Admistracao\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Admistracao\\Create.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Admistracao\\Create.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Admistracao\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T21:37:28.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout_Cadastro.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Shared\\_Layout_Cadastro.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Shared\\_Layout_Cadastro.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Shared\\_Layout_Cadastro.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Shared\\_Layout_Cadastro.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T23:29:13.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Program.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Program.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Program.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T21:49:22.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\appsettings.json",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\appsettings.json",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\appsettings.json",
+              "RelativeToolTip": "ProjetoFinalFront\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T20:41:24.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T21:16:46.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T20:54:25.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251022204635_AddBanco.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Data\\Migrations\\20251022204635_AddBanco.cs",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Data\\Migrations\\20251022204635_AddBanco.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Data\\Migrations\\20251022204635_AddBanco.cs",
+              "RelativeToolTip": "ProjetoFinalFront\\Data\\Migrations\\20251022204635_AddBanco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:46:36.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ProjetoFinalFront\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-22T20:40:32.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProjetoFinalFront.csproj",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\ProjetoFinalFront.csproj",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\ProjetoFinalFront.csproj",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\ProjetoFinalFront.csproj",
+              "RelativeToolTip": "ProjetoFinalFront\\ProjetoFinalFront.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T20:38:54.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinalFront\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\JHAR_Front\\ProjetoFinalFront\\ProjetoFinalFront\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "ProjetoFinalFront\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T20:26:08.177Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
