@@ -1,53 +1,53 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\",
+  "WorkspaceRootPath": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251127112315_alterandobancodedados02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251127112315_alterandobancodedados02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\carrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\carrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\inputmodels\\itemcarrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\inputmodels\\itemcarrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\controllers\\carrinhoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\controllers\\carrinhoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\inputmodels\\carrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\inputmodels\\carrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\viewmodels\\carrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\viewmodels\\carrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\inputmodels\\produtoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\inputmodels\\produtoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\inputmodels\\produtoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\viewmodels\\itemcarrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251127112315_alterandobancodedados02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251127112315_alterandobancodedados02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\carrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\carrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\inputmodels\\itemcarrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\inputmodels\\itemcarrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\controllers\\carrinhoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\controllers\\carrinhoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\inputmodels\\carrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\inputmodels\\carrinhoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\viewmodels\\carrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\viewmodels\\carrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\viewmodels\\itemcarrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\viewmodels\\itemcarrinhoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -60,7 +60,7 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104936_alterandobancodedados06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -73,7 +73,7 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103546_alterandobancodedados03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\viewmodels\\produtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\viewmodels\\produtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\viewmodels\\produtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -86,23 +86,23 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103154_alterandobancodedados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\model\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\model\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251127111541_alterandobancodedados01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251127111541_alterandobancodedados01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251127111541_alterandobancodedados01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\users\\senai3em\\downloads\\projeto - jhar\\jhar-style-main (3)\\jhar-style-main (02)\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251127105712_alterandobancodedados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|c:\\jhar-style-projeto\\jhar-style-main\\projetofinal_api\\projetofinal_api\\migrations\\20251127105712_alterandobancodedados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96E5DE4E-E34E-41AB-84F9-DDF013562CCF}|ProjetoFinal_API\\ProjetoFinal_API.csproj|solutionrelative:projetofinal_api\\migrations\\20251127105712_alterandobancodedados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -113,40 +113,40 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "20251127112315_alterandobancodedados02.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127112315_alterandobancodedados02.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127112315_alterandobancodedados02.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251127112315_alterandobancodedados02.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127112315_alterandobancodedados02.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127112315_alterandobancodedados02.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251127112315_alterandobancodedados02.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAoAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAaAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-27T11:23:15.198Z",
+              "WhenOpened": "2025-11-27T11:23:15.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoInputModel.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
+              "RelativeToolTip": "ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T22:24:33.242Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ProdutoInputModel.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
-              "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
-              "RelativeToolTip": "ProjetoFinal_API\\Model\\InputModels\\ProdutoInputModel.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-23T22:24:33.242Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "CarrinhoInputModel.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\InputModels\\CarrinhoInputModel.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAuwAQAAAARAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -154,11 +154,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "CarrinhosController.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Controllers\\CarrinhosController.cs",
               "ViewState": "AQIAAEoAAAAAAAAAAAAAAFcAAAAtAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -166,11 +166,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "CarrinhoViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\ViewModels\\CarrinhoViewModel.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAARAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -178,11 +178,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "ItemCarrinhoInputModel.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\InputModels\\ItemCarrinhoInputModel.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAArAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -190,11 +190,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Carrinho.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Carrinho.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Carrinho.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\Carrinho.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Carrinho.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Carrinho.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\Carrinho.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -202,11 +202,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Pedido.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Pedido.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Pedido.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\Pedido.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Pedido.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Pedido.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\Pedido.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAqAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -214,11 +214,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "PedidoController.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\PedidoController.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\PedidoController.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Controllers\\PedidoController.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\PedidoController.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Controllers\\PedidoController.cs",
               "ViewState": "AQIAAHcAAAAAAAAAAAAUwJEAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -226,11 +226,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ItemPedido.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemPedido.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemPedido.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ItemPedido.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemPedido.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemPedido.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\ItemPedido.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAuwAsAAAAqAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -240,9 +240,9 @@
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "ItemCarrinhoViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\ViewModels\\ItemCarrinhoViewModel.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAArAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -250,11 +250,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "ItemCarrinho.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemCarrinho.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemCarrinho.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ItemCarrinho.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemCarrinho.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ItemCarrinho.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\ItemCarrinho.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAuwAIAAAARAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -265,9 +265,9 @@
               "DocumentIndex": 17,
               "Title": "20251127104700_alterandobancodedados04.cs",
               "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104700_alterandobancodedados04.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104700_alterandobancodedados04.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104700_alterandobancodedados04.cs",
               "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104700_alterandobancodedados04.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104700_alterandobancodedados04.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104700_alterandobancodedados04.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-27T10:47:00.77Z"
@@ -276,9 +276,9 @@
               "$type": "Document",
               "DocumentIndex": 26,
               "Title": "20251127111541_alterandobancodedados01.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127111541_alterandobancodedados01.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127111541_alterandobancodedados01.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251127111541_alterandobancodedados01.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127111541_alterandobancodedados01.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127111541_alterandobancodedados01.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251127111541_alterandobancodedados01.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -289,9 +289,9 @@
               "DocumentIndex": 16,
               "Title": "20251127104753_alterandobancodedados05.cs",
               "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104753_alterandobancodedados05.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104753_alterandobancodedados05.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104753_alterandobancodedados05.cs",
               "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104753_alterandobancodedados05.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104753_alterandobancodedados05.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104753_alterandobancodedados05.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-27T10:47:53.908Z"
@@ -301,9 +301,9 @@
               "DocumentIndex": 14,
               "Title": "20251127104936_alterandobancodedados06.cs",
               "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104936_alterandobancodedados06.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104936_alterandobancodedados06.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104936_alterandobancodedados06.cs",
               "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104936_alterandobancodedados06.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104936_alterandobancodedados06.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127104936_alterandobancodedados06.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAWAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-27T10:49:36.639Z"
@@ -313,9 +313,9 @@
               "DocumentIndex": 13,
               "Title": "20251127105157_alterandobancodedados08.cs",
               "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105157_alterandobancodedados08.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105157_alterandobancodedados08.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105157_alterandobancodedados08.cs",
               "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105157_alterandobancodedados08.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105157_alterandobancodedados08.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105157_alterandobancodedados08.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-27T10:51:58.013Z"
@@ -324,9 +324,9 @@
               "$type": "Document",
               "DocumentIndex": 27,
               "Title": "20251127105712_alterandobancodedados.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105712_alterandobancodedados.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105712_alterandobancodedados.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Migrations\\20251127105712_alterandobancodedados.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105712_alterandobancodedados.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105712_alterandobancodedados.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Migrations\\20251127105712_alterandobancodedados.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -337,9 +337,9 @@
               "DocumentIndex": 12,
               "Title": "20251127105337_alterandobancodedados010.cs",
               "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105337_alterandobancodedados010.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105337_alterandobancodedados010.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105337_alterandobancodedados010.cs",
               "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105337_alterandobancodedados010.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105337_alterandobancodedados010.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127105337_alterandobancodedados010.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-27T10:53:37.854Z"
@@ -348,9 +348,9 @@
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "Context.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Data\\Context.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Data\\Context.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Data\\Context.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Data\\Context.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Data\\Context.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Data\\Context.cs",
               "ViewState": "AQIAABEAAAAAAAAAAAAwwCsAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -360,9 +360,9 @@
               "$type": "Document",
               "DocumentIndex": 19,
               "Title": "ProdutoViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\ViewModels\\ProdutoViewModel.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -373,9 +373,9 @@
               "DocumentIndex": 20,
               "Title": "20251127103435_alterandobancodedados02.cs",
               "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103435_alterandobancodedados02.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103435_alterandobancodedados02.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103435_alterandobancodedados02.cs",
               "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103435_alterandobancodedados02.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103435_alterandobancodedados02.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103435_alterandobancodedados02.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-27T10:34:35.194Z"
@@ -385,9 +385,9 @@
               "DocumentIndex": 18,
               "Title": "20251127103546_alterandobancodedados03.cs",
               "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103546_alterandobancodedados03.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103546_alterandobancodedados03.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103546_alterandobancodedados03.cs",
               "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103546_alterandobancodedados03.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103546_alterandobancodedados03.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103546_alterandobancodedados03.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-27T10:35:46.276Z"
@@ -397,9 +397,9 @@
               "DocumentIndex": 21,
               "Title": "20251127103231_alterandobancodedados01.cs",
               "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103231_alterandobancodedados01.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103231_alterandobancodedados01.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103231_alterandobancodedados01.cs",
               "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103231_alterandobancodedados01.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103231_alterandobancodedados01.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103231_alterandobancodedados01.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAWAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-27T10:32:31.412Z"
@@ -409,9 +409,9 @@
               "DocumentIndex": 22,
               "Title": "20251127103154_alterandobancodedados.cs",
               "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103154_alterandobancodedados.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103154_alterandobancodedados.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103154_alterandobancodedados.cs",
               "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103154_alterandobancodedados.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103154_alterandobancodedados.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\SENAI3EM\\Downloads\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Migrations\\20251127103154_alterandobancodedados.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-27T10:31:54.32Z"
@@ -420,9 +420,9 @@
               "$type": "Document",
               "DocumentIndex": 24,
               "Title": "ProdutosController.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\ProdutosController.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\ProdutosController.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Controllers\\ProdutosController.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Controllers\\ProdutosController.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Controllers\\ProdutosController.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAmwCgAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -432,9 +432,9 @@
               "$type": "Document",
               "DocumentIndex": 23,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\appsettings.json",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\appsettings.json",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\appsettings.json",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\appsettings.json",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\appsettings.json",
               "RelativeToolTip": "ProjetoFinal_API\\appsettings.json",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAACLAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -444,9 +444,9 @@
               "$type": "Document",
               "DocumentIndex": 25,
               "Title": "Produto.cs",
-              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Produto.cs",
+              "DocumentMoniker": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Produto.cs",
               "RelativeDocumentMoniker": "ProjetoFinal_API\\Model\\Produto.cs",
-              "ToolTip": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Produto.cs",
+              "ToolTip": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\Model\\Produto.cs",
               "RelativeToolTip": "ProjetoFinal_API\\Model\\Produto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

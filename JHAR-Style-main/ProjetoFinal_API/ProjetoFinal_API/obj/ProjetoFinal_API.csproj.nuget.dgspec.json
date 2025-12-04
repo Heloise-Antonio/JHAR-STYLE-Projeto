@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj": {}
+    "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj": {}
   },
   "projects": {
-    "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj": {
+    "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj",
+        "projectUniqueName": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj",
         "projectName": "ProjetoFinal_API",
-        "projectPath": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj",
+        "projectPath": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj",
         "packagesPath": "C:\\Users\\SENAI3EM\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\obj\\",
+        "outputPath": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

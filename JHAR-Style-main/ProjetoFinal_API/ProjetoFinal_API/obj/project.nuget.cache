@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "UgAqFBfclTI=",
+  "dgSpecHash": "/UhFWWGnFX0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\SENAI3EM\\Downloads\\Projeto - JHAR\\JHAR-Style-main (3)\\JHAR-Style-main (02)\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj",
+  "projectFilePath": "C:\\JHAR-STYLE-Projeto\\JHAR-Style-main\\ProjetoFinal_API\\ProjetoFinal_API\\ProjetoFinal_API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\SENAI3EM\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\SENAI3EM\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
